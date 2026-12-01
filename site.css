@@ -23,3 +23,15 @@
 .cq-footer a:hover{color:var(--cq-text)}
 
 @media(max-width:800px){.cq-sub{margin-left:0}}
+
+/* Navegação reorganizada: menu Canais com submenu acessível */
+.menu{align-items:center}
+.nav-group{position:relative;color:var(--h-mute);font:inherit}
+.nav-group summary{cursor:pointer;list-style:none;padding:.1rem .2rem}
+.nav-group summary::-webkit-details-marker{display:none}
+.nav-group summary::after{content:" ▾";font-size:.75em}
+.nav-group[open] summary,.nav-group summary:hover{color:var(--h-text)}
+.nav-menu{position:absolute;top:calc(100% + .55rem);left:0;min-width:220px;padding:.45rem;background:var(--h-bg);border:1px solid var(--h-line);border-radius:8px;box-shadow:0 12px 30px #0008;display:grid;gap:.15rem;z-index:100}
+.nav-menu a{padding:.55rem .7rem;border-radius:5px;white-space:nowrap}
+.nav-menu a:hover{background:var(--h-line);color:var(--h-text)}
+@media(max-width:800px){.menu{align-items:flex-start;gap:.55rem 1rem}.nav-group{width:auto}.nav-menu{position:static;margin-top:.35rem;box-shadow:none;min-width:190px}.bar{align-items:flex-start}}

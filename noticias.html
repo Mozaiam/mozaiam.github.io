@@ -108,7 +108,14 @@ li { margin: .5rem 0; }
 <header class="top">
 <div class="wrap bar">
 <a class="logo" href="index.html"><img alt="" height="40" src="icone.png" width="40"/>Controle Quebrado</a>
-<nav aria-label="Principal" class="menu"><a href="index.html#canais">Canais</a><a href="index.html#videos">Vídeos</a><a href="index.html#emulacao">Emulação</a><a href="index.html#recompilados">Recompilados</a><a href="index.html#linux">Linux</a><a href="comandos.html">Comandos</a><a href="quiz-driver.html">Quiz de driver</a><a href="indicados.html">Indicados</a></nav>
+<nav aria-label="Principal" class="menu">
+<a href="index.html">Início</a>
+<a href="noticias.html">Notícias</a>
+<a href="videos.html">Vídeos</a>
+<a href="pcsx2-linux-mint.html">Guias</a>
+<details class="nav-group"><summary>Canais</summary><div class="nav-menu"><a href="canal-controle-quebrado.html">Controle Quebrado</a><a href="canal-caio-mendonca.html">Caio Mendonça</a></div></details>
+<a href="sobre.html">Sobre</a>
+</nav>
 <a class="sub" href="https://www.youtube.com/@controlequebrado_tv">Inscreva-se no canal</a>
 </div>
 </header>
@@ -116,17 +123,17 @@ li { margin: .5rem 0; }
 <h1>Todas as <span>notícias</span></h1>
 <p>Lançamentos de Linux, games, emulação e recompilações, do mais novo para o mais antigo. <a href="feed.xml">Assine o feed RSS</a>.</p>
 <p><label class="sr-only" for="busca">Buscar nas notícias</label><input autocomplete="off" class="busca" id="busca" placeholder="Buscar: Proton, Steam, PCSX2..." type="search"/></p>
-<p aria-live="polite" class="sr-only" id="contagem"></p>
+<p aria-live="polite" class="sr-only" id="contagem"></p><div class="filtros-canal" role="group" aria-label="Filtrar notícias por canal" style="display:flex;gap:.55rem;flex-wrap:wrap;margin:.8rem 0 1rem"><button type="button" class="btn ghost" data-filtro="todos" aria-pressed="true">Todas</button><button type="button" class="btn ghost" data-filtro="controle" aria-pressed="false">Controle Quebrado</button><button type="button" class="btn ghost" data-filtro="caio" aria-pressed="false">Caio Mendonça</button></div>
 <ul class="lista-noticias" id="lista">
-<li class="item" data-texto="steam next fest fevereiro 2027 cancelado valve revisao submissions jogos demos">
+<li class="item" data-canal="controle" data-texto="steam next fest fevereiro 2027 cancelado valve revisao submissions jogos demos">
 <a aria-hidden="true" href="noticia-steam-next-fest-cancelado.html" tabindex="-1"><img alt="" loading="lazy" src="noticia-steam.jpg"/></a><div><p class="meta">[ Steam · PC Games ] · <time datetime="2026-12-01">1º de dezembro de 2026</time></p><h2><a href="noticia-steam-next-fest-cancelado.html">Steam Next Fest de fevereiro de 2027 é cancelado</a></h2><p>Valve cancela o evento para trabalhar em melhorias no processo de análise e na descoberta de jogos.</p></div></li>
-<li class="item" data-texto="ge proton 11-16 linux dxvk vkd3d proton shader wayland">
+<li class="item" data-canal="controle" data-texto="ge proton 11-16 linux dxvk vkd3d proton shader wayland">
 <a aria-hidden="true" href="noticia-ge-proton-11-16.html" tabindex="-1"><img alt="" loading="lazy" src="noticia-proton.jpg"/></a><div><p class="meta">[ Linux · Proton ] · <time datetime="2026-12-01">1º de dezembro de 2026</time></p><h2><a href="noticia-ge-proton-11-16.html">GE-Proton 11-16 traz correções de shaders e melhorias no Wayland</a></h2><p>Atualização comunitária corrige renderização, controles e problemas em jogos no Linux.</p></div></li>
 
-<li class="item" data-texto="underground 2 revived need for speed underground 2 navegador multiplayer webgpu comunidade nfsu2 caio mendonca"><a aria-hidden="true" href="underground-2-revived.html" tabindex="-1"><img alt="" height="563" loading="lazy" src="nfsu2-revived.jpg" width="1000"/></a><div><p class="meta">[ Need for Speed ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="underground-2-revived.html">Underground 2 Revived: NFSU2 no navegador</a></h2><p>Projeto comunitário com multiplayer, free roam e melhorias; o código público foi arquivado, mas o site segue ativo.</p></div></li>
-<li class="item" data-texto="gta vi pc port nao oficial vazamento xbox series x leonida take two dmca recompilacao rumor"><a aria-hidden="true" href="noticia-gta6-lancamento.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-gta6.jpg" width="800"/></a><div><p class="meta">[ GTA VI · Vazamentos ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="noticia-gta6-lancamento.html">GTA VI no PC: port não oficial é derrubado pela Take-Two</a></h2><p>O projeto Leonida tentava recompilar uma build atribuída ao Xbox. Uma notificação DMCA levou à remoção de milhares de repositórios.</p></div></li>
-<li class="item" data-texto="gta vi easter eggs segredos descobertas jogadores vice city dexter velozes furiosos referencias"><a aria-hidden="true" href="noticia-gta6-easter-eggs.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-gta6.jpg" width="800"/></a><div><p class="meta">[ GTA VI · Descobertas ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="noticia-gta6-easter-eggs.html">GTA VI: easter eggs e segredos descobertos pelos jogadores</a></h2><p>Referências a outros jogos, cultura pop e pistas escondidas estão entre as descobertas divulgadas após o lançamento.</p></div></li>
-<li class="item" data-texto="proton 11.0-3 chega como versão estável a valve lançou o proton 11.0-3 como nova versão estável, com 15 jogos a mais funcionando no linux e correções de problemas do proton 11. proton">
+<li class="item" data-texto="underground 2 revived need for speed underground 2 navegador multiplayer webgpu comunidade nfsu2 caio mendonca" data-canal="caio"><a aria-hidden="true" href="underground-2-revived.html" tabindex="-1"><img alt="" height="563" loading="lazy" src="nfsu2-revived.jpg" width="1000"/></a><div><p class="meta">[ Need for Speed ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="underground-2-revived.html">Underground 2 Revived: NFSU2 no navegador</a></h2><p>Projeto comunitário com multiplayer, free roam e melhorias; o código público foi arquivado, mas o site segue ativo.</p></div></li>
+<li class="item" data-canal="geral" data-texto="gta vi pc port nao oficial vazamento xbox series x leonida take two dmca recompilacao rumor"><a aria-hidden="true" href="noticia-gta6-lancamento.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-gta6.jpg" width="800"/></a><div><p class="meta">[ GTA VI · Vazamentos ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="noticia-gta6-lancamento.html">GTA VI no PC: port não oficial é derrubado pela Take-Two</a></h2><p>O projeto Leonida tentava recompilar uma build atribuída ao Xbox. Uma notificação DMCA levou à remoção de milhares de repositórios.</p></div></li>
+<li class="item" data-canal="geral" data-texto="gta vi easter eggs segredos descobertas jogadores vice city dexter velozes furiosos referencias"><a aria-hidden="true" href="noticia-gta6-easter-eggs.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-gta6.jpg" width="800"/></a><div><p class="meta">[ GTA VI · Descobertas ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="noticia-gta6-easter-eggs.html">GTA VI: easter eggs e segredos descobertos pelos jogadores</a></h2><p>Referências a outros jogos, cultura pop e pistas escondidas estão entre as descobertas divulgadas após o lançamento.</p></div></li>
+<li class="item" data-canal="controle" data-texto="proton 11.0-3 chega como versão estável a valve lançou o proton 11.0-3 como nova versão estável, com 15 jogos a mais funcionando no linux e correções de problemas do proton 11. proton">
 <a aria-hidden="true" href="noticia-proton-11-0-3-estavel.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-proton.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Proton ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p>
@@ -135,7 +142,7 @@ li { margin: .5rem 0; }
 </div>
 </li>
 
-<li class="item" data-texto="scum ganha suporte oficial no linux pelo proton o jogo de sobrevivência scum agora tem suporte oficial no linux pelo proton, inclusive para entrar em servidores multiplayer. games no linux">
+<li class="item" data-canal="controle" data-texto="scum ganha suporte oficial no linux pelo proton o jogo de sobrevivência scum agora tem suporte oficial no linux pelo proton, inclusive para entrar em servidores multiplayer. games no linux">
 <a aria-hidden="true" href="noticia-scum-proton.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-scum.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Games no Linux ] · <time datetime="2026-11-12">12 de novembro de 2026</time></p>
@@ -143,7 +150,7 @@ li { margin: .5rem 0; }
 <p>O jogo de sobrevivência SCUM agora tem suporte oficial no Linux pelo Proton, inclusive para entrar em servidores multiplayer.</p>
 </div>
 </li>
-<li class="item" data-texto="steam no linux agora é um aplicativo de 64 bits a atualização estável da steam de 11 de novembro trouxe o cliente para linux em 64 bits, rodando dentro de um contêiner do steam runtime. games no linux">
+<li class="item" data-canal="controle" data-texto="steam no linux agora é um aplicativo de 64 bits a atualização estável da steam de 11 de novembro trouxe o cliente para linux em 64 bits, rodando dentro de um contêiner do steam runtime. games no linux">
 <a aria-hidden="true" href="noticia-steam-cliente-64-bits.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-steam64.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Games no Linux ] · <time datetime="2026-11-12">12 de novembro de 2026</time></p>
@@ -151,7 +158,7 @@ li { margin: .5rem 0; }
 <p>A atualização estável da Steam de 11 de novembro trouxe o cliente para Linux em 64 bits, rodando dentro de um contêiner do Steam Runtime.</p>
 </div>
 </li>
-<li class="item" data-texto="proton 11.0-3 está em testes; experimental ganha correções a valve atualizou o proton experimental com correções para jogos do windows no linux, e uma candidata ao proton 11.0-3 está em testes para virar a próxima versão estável. proton">
+<li class="item" data-canal="controle" data-texto="proton 11.0-3 está em testes; experimental ganha correções a valve atualizou o proton experimental com correções para jogos do windows no linux, e uma candidata ao proton 11.0-3 está em testes para virar a próxima versão estável. proton">
 <a aria-hidden="true" href="noticia-proton-11-0-3-testes.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-proton.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Proton ] · <time datetime="2026-11-10">10 de novembro de 2026</time></p>
@@ -159,7 +166,7 @@ li { margin: .5rem 0; }
 <p>A Valve atualizou o Proton Experimental com correções para jogos do Windows no Linux, e uma candidata ao Proton 11.0-3 está em testes para virar a próxima versão estável.</p>
 </div>
 </li>
-<li class="item" data-texto="linux chega perto de 4% na pesquisa da steam no levantamento de outubro de 2026 da valve, o linux ficou com 3,95% dos sistemas, perto da marca de 4%, e o windows com 93,70%. games no linux">
+<li class="item" data-canal="controle" data-texto="linux chega perto de 4% na pesquisa da steam no levantamento de outubro de 2026 da valve, o linux ficou com 3,95% dos sistemas, perto da marca de 4%, e o windows com 93,70%. games no linux">
 <a aria-hidden="true" href="noticia-steam-linux-quase-4-por-cento.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-steam.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Games no Linux ] · <time datetime="2026-11-02">2 de novembro de 2026</time></p>
@@ -167,7 +174,7 @@ li { margin: .5rem 0; }
 <p>No levantamento de outubro de 2026 da Valve, o Linux ficou com 3,95% dos sistemas, perto da marca de 4%, e o Windows com 93,70%.</p>
 </div>
 </li>
-<li class="item" data-texto="kernel linux 7.3 chega; veja qual kernel você usa o kernel linux 7.3 foi lançado. para quem joga com pouca memória de vídeo, a novidade é a primeira parte de um trabalho de engenheiros da valve: quando a memória da placa enche, o kernel pode mover dados menos importantes para a ram do sistema. linux">
+<li class="item" data-canal="controle" data-texto="kernel linux 7.3 chega; veja qual kernel você usa o kernel linux 7.3 foi lançado. para quem joga com pouca memória de vídeo, a novidade é a primeira parte de um trabalho de engenheiros da valve: quando a memória da placa enche, o kernel pode mover dados menos importantes para a ram do sistema. linux">
 <a aria-hidden="true" href="noticia-kernel-linux-7-3.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-kernel.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Linux ] · <time datetime="2026-10-19">19 de outubro de 2026</time></p>
@@ -175,7 +182,7 @@ li { margin: .5rem 0; }
 <p>O kernel Linux 7.3 foi lançado. Para quem joga com pouca memória de vídeo, a novidade é a primeira parte de um trabalho de engenheiros da Valve: quando a memória da placa enche, o kernel pode mover dados menos importantes para a RAM do sistema.</p>
 </div>
 </li>
-<li class="item" data-texto="linux mint 27 “adrien”: data de lançamento e novidades o linux mint 27 “adrien” deve sair no natal de 2026, com base no ubuntu 26.04, cinnamon em wayland e fim das versões intermediárias. veja o que já é oficial. linux">
+<li class="item" data-canal="controle" data-texto="linux mint 27 “adrien”: data de lançamento e novidades o linux mint 27 “adrien” deve sair no natal de 2026, com base no ubuntu 26.04, cinnamon em wayland e fim das versões intermediárias. veja o que já é oficial. linux">
 <a aria-hidden="true" href="noticia-linux-mint-27.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-mint.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Linux ] · <time datetime="2026-10-14">14 de outubro de 2026</time></p>
@@ -183,7 +190,7 @@ li { margin: .5rem 0; }
 <p>O Linux Mint 27 “Adrien” deve sair no Natal de 2026, com base no Ubuntu 26.04, Cinnamon em Wayland e fim das versões intermediárias. Veja o que já é oficial.</p>
 </div>
 </li>
-<li class="item" data-texto="ogre battle 64 ganha versões jogáveis no pc o projeto de recompilação de ogre battle 64 já tem versões para baixar, e a mais recente, a 0.8.3, é de 14 de outubro. recompilados">
+<li class="item" data-canal="geral" data-texto="ogre battle 64 ganha versões jogáveis no pc o projeto de recompilação de ogre battle 64 já tem versões para baixar, e a mais recente, a 0.8.3, é de 14 de outubro. recompilados">
 <a aria-hidden="true" href="recomp-ogre-battle-64.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="rec-ogre.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Recompilados ] · <time datetime="2026-10-14">14 de outubro de 2026</time></p>
@@ -191,7 +198,7 @@ li { margin: .5rem 0; }
 <p>O projeto de recompilação de Ogre Battle 64 já tem versões para baixar, e a mais recente, a 0.8.3, é de 14 de outubro.</p>
 </div>
 </li>
-<li class="item" data-texto="pcsx2 2.8 chega com foco em desempenho o pcsx2 2.8.0 foi lançado cerca de seis meses depois da versão 2.6.0, com mudanças concentradas no motor gráfico: mais desempenho, correções de renderização e mais precisão. emulação">
+<li class="item" data-canal="controle" data-texto="pcsx2 2.8 chega com foco em desempenho o pcsx2 2.8.0 foi lançado cerca de seis meses depois da versão 2.6.0, com mudanças concentradas no motor gráfico: mais desempenho, correções de renderização e mais precisão. emulação">
 <a aria-hidden="true" href="noticia-pcsx2-2-8.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-pcsx2.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Emulação ] · <time datetime="2026-08-28">28 de agosto de 2026</time></p>
@@ -199,7 +206,7 @@ li { margin: .5rem 0; }
 <p>O PCSX2 2.8.0 foi lançado cerca de seis meses depois da versão 2.6.0, com mudanças concentradas no motor gráfico: mais desempenho, correções de renderização e mais precisão.</p>
 </div>
 </li>
-<li class="item" data-texto="mario kart wiicompiled sai do anúncio e ganha repositório o mario kart wiicompiled, anunciado em 15 de julho como a primeira recompilação estática de um jogo de wii, já tem repositório público com instruções de instalação. recompilados">
+<li class="item" data-canal="geral" data-texto="mario kart wiicompiled sai do anúncio e ganha repositório o mario kart wiicompiled, anunciado em 15 de julho como a primeira recompilação estática de um jogo de wii, já tem repositório público com instruções de instalação. recompilados">
 <a aria-hidden="true" href="recomp-mario-kart-wiicompiled.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="rec-mariokart.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Recompilados ] · <time datetime="2026-07-15">15 de julho de 2026</time></p>
@@ -207,7 +214,7 @@ li { margin: .5rem 0; }
 <p>O Mario Kart Wiicompiled, anunciado em 15 de julho como a primeira recompilação estática de um jogo de Wii, já tem repositório público com instruções de instalação.</p>
 </div>
 </li>
-<li class="item" data-texto="banjo: recompiled chega ao pc, mac e linux um port de banjo-kazooie para pc foi lançado pelo mesmo desenvolvedor da ferramenta n64: recompiled. recompilados">
+<li class="item" data-canal="controle" data-texto="banjo: recompiled chega ao pc, mac e linux um port de banjo-kazooie para pc foi lançado pelo mesmo desenvolvedor da ferramenta n64: recompiled. recompilados">
 <a aria-hidden="true" href="recomp-banjo-recompiled.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="rec-banjo.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Recompilados ] · <time datetime="2026-01-26">26 de janeiro de 2026</time></p>
@@ -215,7 +222,7 @@ li { margin: .5rem 0; }
 <p>Um port de Banjo-Kazooie para PC foi lançado pelo mesmo desenvolvedor da ferramenta N64: Recompiled.</p>
 </div>
 </li>
-<li class="item" data-texto="quest 64 ganha port nativo para pc quest 64 ganhou um port para pc feito com o n64recomp, na versão 0.1. recompilados">
+<li class="item" data-canal="geral" data-texto="quest 64 ganha port nativo para pc quest 64 ganhou um port para pc feito com o n64recomp, na versão 0.1. recompilados">
 <a aria-hidden="true" href="recomp-quest-64.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="rec-quest64.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Recompilados ] · <time datetime="2026-01-13">13 de janeiro de 2026</time></p>
@@ -251,5 +258,5 @@ li { margin: .5rem 0; }
   campo.addEventListener("input", filtrar);
 })();
 </script>
-</body>
+<script>(function(){const buttons=[...document.querySelectorAll('[data-filtro]')];const items=[...document.querySelectorAll('#lista .item')];function apply(value){buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filtro===value)));items.forEach(item=>{const c=item.dataset.canal||'geral';item.hidden=!(value==='todos'||c==='geral'||c===value);});}buttons.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.filtro)));const params=new URLSearchParams(location.search);if(['controle','caio'].includes(params.get('canal')))apply(params.get('canal'));})();</script></body>
 </html>
