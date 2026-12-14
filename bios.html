@@ -1,26 +1,27 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Como conseguir a BIOS do PS2 | Controle Quebrado</title>
-<meta name="description" content="Guia para configurar o PCSX2 com a BIOS do seu próprio PS2, com passo a passo e perguntas frequentes.">
-<link rel="canonical" href="https://mozaiam.github.io/bios.html">
-<link rel="icon" type="image/png" href="icone.png">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="Controle Quebrado">
-<meta property="og:title" content="Como conseguir a BIOS do PS2 | Controle Quebrado">
-<meta property="og:description" content="Guia para configurar o PCSX2 com a BIOS do seu próprio PS2, com passo a passo e perguntas frequentes.">
-<meta property="og:url" content="https://mozaiam.github.io/bios.html">
-<meta property="og:image" content="https://mozaiam.github.io/preview.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Controle Quebrado: PC, games, Linux e tecnologia, com o mascote encapuzado segurando um controle rachado">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0d12">
-<link rel="preload" href="fontes/BebasNeue-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fontes/Barlow-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<meta content="Guia para configurar o PCSX2 com a BIOS do seu próprio PS2, com passo a passo e perguntas frequentes." name="description"/>
+<link href="https://mozaiam.github.io/bios.html" rel="canonical"/>
+<link href="icone.png" rel="icon" type="image/png"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="Controle Quebrado" property="og:site_name"/>
+<meta content="Como conseguir a BIOS do PS2 | Controle Quebrado" property="og:title"/>
+<meta content="Guia para configurar o PCSX2 com a BIOS do seu próprio PS2, com passo a passo e perguntas frequentes." property="og:description"/>
+<meta content="https://mozaiam.github.io/bios.html" property="og:url"/>
+<meta content="https://mozaiam.github.io/preview.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Controle Quebrado: PC, games, Linux e tecnologia, com o mascote encapuzado segurando um controle rachado" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="#0b0d12" name="theme-color"/>
+<link as="font" crossorigin="" href="fontes/BebasNeue-Regular.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="fontes/Barlow-Regular.woff2" rel="preload" type="font/woff2"/>
 <style>
 @font-face { font-family: "Bebas Neue"; src: url("fontes/BebasNeue-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Barlow"; src: url("fontes/Barlow-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -92,24 +93,24 @@ li { margin: .75rem 0; }
 .bot a:hover{color:var(--h-text)}
 @media(max-width:800px){.top{position:static}.bar{flex-wrap:wrap}.menu{flex:1 1 100%;order:3}.top .sub{margin-left:auto}}
 </style>
-<link rel="stylesheet" href="tema.css"><link rel="stylesheet" href="redesign.css">
+<link href="tema.css" rel="stylesheet"/><link href="redesign.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Como conseguir a BIOS do PS2", "image": ["https://mozaiam.github.io/preview.jpg"], "author": {"@type": "Person", "name": "Caio Mendonça"}, "publisher": {"@type": "Organization", "name": "Controle Quebrado"}, "mainEntityOfPage": "https://mozaiam.github.io/bios.html", "inLanguage": "pt-BR"}</script>
-<link rel="alternate" type="application/rss+xml" title="Controle Quebrado" href="https://mozaiam.github.io/feed.xml">
+
 </head>
 <body>
 <header class="top">
-  <div class="wrap bar">
-    <a class="logo" href="index.html"><img src="icone.png" alt="" width="40" height="40">Controle Quebrado</a>
-    <nav aria-label="Principal" class="menu">
+<div class="wrap bar">
+<a class="logo" href="index.html"><img alt="" height="40" src="icone.png" width="40"/>Controle Quebrado</a>
+<nav aria-label="Principal" class="menu">
 <a href="index.html">Início</a>
-<a href="noticias.html">Notícias</a>
+
 <a href="videos.html">Vídeos</a>
 <a href="pcsx2-linux-mint.html">Guias</a>
 <details class="nav-group"><summary>Canais</summary><div class="nav-menu"><a href="canal-controle-quebrado.html">Controle Quebrado</a><a href="canal-caio-mendonca.html">Caio Mendonça</a></div></details>
 <a href="sobre.html">Sobre</a>
 </nav>
-    <a class="sub" href="https://www.youtube.com/@controlequebrado_tv">Inscreva-se no canal</a>
-  </div>
+<a class="sub" href="https://www.youtube.com/@controlequebrado_tv">Inscreva-se no canal</a>
+</div>
 </header>
 <main class="container">
 <h1>Como conseguir a <span>BIOS do PS2</span></h1>
@@ -118,12 +119,12 @@ li { margin: .75rem 0; }
 <p>A BIOS é o software interno do PS2 e é protegida por direitos autorais. Por isso o projeto não distribui esse arquivo e orienta que cada pessoa extraia a BIOS do console que possui.</p>
 <h2>Passo a passo</h2>
 <ol>
-  <li>Tenha em mãos um PS2 seu. A extração só vale para o seu próprio console.</li>
-  <li>Abra a documentação oficial em <a href="https://pcsx2.net/docs" target="_blank" rel="noopener">pcsx2.net/docs</a> e procure a página sobre a BIOS. É lá que fica o método atualizado.</li>
-  <li>Siga o método indicado para extrair a BIOS do seu console. O processo exige software ou hardware específico, então leia tudo com calma antes de começar.</li>
-  <li>Salve os arquivos extraídos em uma pasta no seu computador.</li>
-  <li>No PCSX2, abra <strong>Configurações &gt; BIOS</strong>, clique em <strong>Procurar</strong> para apontar a pasta onde salvou os arquivos e atualize a lista.</li>
-  <li>Selecione a BIOS que apareceu na lista.</li>
+<li>Tenha em mãos um PS2 seu. A extração só vale para o seu próprio console.</li>
+<li>Abra a documentação oficial em <a href="https://pcsx2.net/docs" rel="noopener" target="_blank">pcsx2.net/docs</a> e procure a página sobre a BIOS. É lá que fica o método atualizado.</li>
+<li>Siga o método indicado para extrair a BIOS do seu console. O processo exige software ou hardware específico, então leia tudo com calma antes de começar.</li>
+<li>Salve os arquivos extraídos em uma pasta no seu computador.</li>
+<li>No PCSX2, abra <strong>Configurações &gt; BIOS</strong>, clique em <strong>Procurar</strong> para apontar a pasta onde salvou os arquivos e atualize a lista.</li>
+<li>Selecione a BIOS que apareceu na lista.</li>
 </ol>
 <p>Além da BIOS, você precisa dos jogos, que também devem ser seus: discos originais ou cópias feitas por você dos seus próprios discos.</p>
 <h2>Perguntas frequentes</h2>
@@ -137,12 +138,12 @@ li { margin: .75rem 0; }
 <p><a href="index.html#emulacao">Voltar aos tutoriais</a></p>
 </main>
 <footer class="bot">
-  <div class="wrap">
-    <span>© 2026 Controle Quebrado</span>
-    <nav aria-label="Rodapé">
-      <a href="sobre.html">Sobre</a><a href="noticias.html">Notícias</a><a href="comandos.html">Comandos</a><a href="quiz-driver.html">Quiz de driver</a><a href="indicados.html">Indicados</a><a href="contato.html">Contato</a><a href="privacidade.html">Privacidade</a><a href="apoie.html">Apoie</a><a href="feed.xml">RSS</a><a href="https://www.youtube.com/@controlequebrado_tv" target="_blank" rel="noopener">Controle Quebrado</a><a href="https://www.youtube.com/@caiomendonca8509/videos" target="_blank" rel="noopener">Caio Mendonça</a>
-    </nav>
-  </div>
+<div class="wrap">
+<span>© 2026 Controle Quebrado</span>
+<nav aria-label="Rodapé">
+<a href="sobre.html">Sobre</a><a href="comandos.html">Comandos</a><a href="quiz-driver.html">Quiz de driver</a><a href="indicados.html">Indicados</a><a href="contato.html">Contato</a><a href="privacidade.html">Privacidade</a><a href="apoie.html">Apoie</a><a href="https://www.youtube.com/@controlequebrado_tv" rel="noopener" target="_blank">Controle Quebrado</a><a href="https://www.youtube.com/@caiomendonca8509/videos" rel="noopener" target="_blank">Caio Mendonça</a>
+</nav>
+</div>
 </footer>
 </body>
 </html>
