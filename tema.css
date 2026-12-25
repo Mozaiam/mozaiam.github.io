@@ -62,8 +62,8 @@ body code{color:#9af0ff}
 body .prompt{color:var(--rd)}
 body .copiar{border-radius:0;background:transparent;font:600 .7rem var(--mono);text-transform:uppercase;letter-spacing:.08em;border-color:rgba(62,224,255,.45);color:var(--cy)}
 body .copiar:hover{background:var(--cy);color:#05040a;border-color:var(--cy)}
-body details{border-radius:2px;border:1px solid rgba(255,255,255,.1);border-left:3px solid var(--rd);background:rgba(23,19,29,.8)}
-body summary{font:600 .95rem var(--mono)}
+body details:not(.nav-group){border-radius:2px;border:1px solid rgba(255,255,255,.1);border-left:3px solid var(--rd);background:rgba(23,19,29,.8)}
+body details:not(.nav-group)>summary{font:600 .95rem var(--mono)}
 body .opcao{border-radius:0;font:700 .82rem var(--mono);text-transform:uppercase;letter-spacing:.07em;border:1px solid rgba(255,255,255,.16)}
 body .opcao:hover{border-color:var(--cy);box-shadow:0 0 16px rgba(62,224,255,.22)}
 body .opcao[aria-pressed="true"]{border-color:var(--rd);background:rgba(227,18,63,.14);box-shadow:0 0 18px rgba(227,18,63,.4)}
@@ -83,7 +83,7 @@ a:focus-visible,button:focus-visible{outline-color:var(--cy)}
 
 /* Foto pequena do produto, ao lado do texto (miniatura 165x165, não esticar) */
 .com-foto{display:flex;gap:1.1rem;align-items:flex-start}
-.com-foto>div{flex:1 1 auto;min-width:0}
+.com-foto>div:not(.fotos){flex:1 1 auto;min-width:0}
 .foto-produto{flex:none;width:165px;height:165px;object-fit:contain;background:#fff;border:1px solid rgba(255,255,255,.09)}
 @media(max-width:520px){.com-foto{flex-direction:column}}
 

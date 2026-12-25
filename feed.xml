@@ -4,14 +4,57 @@
   <title>Controle Quebrado · Games, PC e tecnologia</title>
   <link>https://mozaiam.github.io/</link>
   <atom:link href="https://mozaiam.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Notícias, rumores verificados, descobertas, guias e tutoriais de games, PC, Linux e tecnologia. Conteúdo dos canais Controle Quebrado e Caio Mendonça.</description>
+  <description>Notícias, rumores identificados, descobertas, guias e tutoriais de games, PC, Linux e tecnologia. Conteúdo dos canais Controle Quebrado e Caio Mendonça.</description>
   <language>pt-BR</language>
   <lastBuildDate>Tue, 01 Dec 2026 12:00:00 -0300</lastBuildDate>
-  <item><title>Steam Next Fest de fevereiro de 2027 é cancelado</title><link>https://mozaiam.github.io/noticia-steam-next-fest-cancelado.html</link><guid isPermaLink="true">https://mozaiam.github.io/noticia-steam-next-fest-cancelado.html</guid><pubDate>Tue, 01 Dec 2026 12:00:00 -0300</pubDate><category>Steam</category><description>Valve cancela o evento para reformular processos de análise e descoberta.</description></item>
-  <item><title>GE-Proton 11-16 traz correções de shaders e melhorias no Wayland</title><link>https://mozaiam.github.io/noticia-ge-proton-11-16.html</link><guid isPermaLink="true">https://mozaiam.github.io/noticia-ge-proton-11-16.html</guid><pubDate>Tue, 01 Dec 2026 12:00:00 -0300</pubDate><category>Linux · Proton</category><description>Atualização comunitária corrige renderização, controles e problemas em jogos no Linux.</description></item>
-  <item><title>Underground 2 Revived: NFSU2 no navegador</title><link>https://mozaiam.github.io/underground-2-revived.html</link><guid isPermaLink="true">https://mozaiam.github.io/underground-2-revived.html</guid><pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate><category>Need for Speed</category><description>Projeto comunitário mantém Need for Speed Underground 2 jogável no navegador com multiplayer e melhorias; o código público foi arquivado, mas o site continua ativo.</description></item>
-  <item><title>GTA VI no PC: port não oficial é derrubado pela Take-Two</title><link>https://mozaiam.github.io/noticia-gta6-lancamento.html</link><guid isPermaLink="true">https://mozaiam.github.io/noticia-gta6-lancamento.html</guid><pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate><category>GTA VI · Vazamentos</category><description>O projeto Leonida tentava recompilar uma build atribuída ao Xbox; uma notificação DMCA levou à remoção de milhares de repositórios.</description></item>
-  <item><title>GTA VI: easter eggs e segredos descobertos pelos jogadores</title><link>https://mozaiam.github.io/noticia-gta6-easter-eggs.html</link><guid isPermaLink="true">https://mozaiam.github.io/noticia-gta6-easter-eggs.html</guid><pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate><category>GTA VI · Descobertas</category><description>Referências a outros jogos, cultura pop e pistas escondidas estão entre as descobertas divulgadas após o lançamento.</description></item>
+  <item>
+    <title>Steam Next Fest de fevereiro de 2027 é cancelado</title>
+    <link>https://mozaiam.github.io/noticia-steam-next-fest-cancelado.html</link>
+    <guid isPermaLink="true">https://mozaiam.github.io/noticia-steam-next-fest-cancelado.html</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 -0300</pubDate>
+    <category>Steam · PC Games</category>
+    <description>Valve cancela o Steam Next Fest de fevereiro de 2027 para reformular processos de análise e descoberta; mira a edição de junho.</description>
+  </item>
+  <item>
+    <title>GE-Proton 11-16 traz correções de shaders e melhorias no Wayland</title>
+    <link>https://mozaiam.github.io/noticia-ge-proton-11-16.html</link>
+    <guid isPermaLink="true">https://mozaiam.github.io/noticia-ge-proton-11-16.html</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 -0300</pubDate>
+    <category>Linux · Proton</category>
+    <description>GE-Proton 11-16 atualiza DXVK e VKD3D-Proton e corrige problemas de renderização, controles e Wayland em jogos no Linux.</description>
+  </item>
+  <item>
+    <title>DXVK 3.2 melhora o frame pacing em jogos Direct3D</title>
+    <link>https://mozaiam.github.io/noticia-dxvk-3-2.html</link>
+    <guid isPermaLink="true">https://mozaiam.github.io/noticia-dxvk-3-2.html</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 -0300</pubDate>
+    <category>Linux · Games</category>
+    <description>DXVK 3.2 adiciona suporte a Present Timing e melhorias e correções para jogos Direct3D executados via Vulkan.</description>
+  </item>
+  <item>
+    <title>Underground 2 Revived: NFSU2 no navegador</title>
+    <link>https://mozaiam.github.io/underground-2-revived.html</link>
+    <guid isPermaLink="true">https://mozaiam.github.io/underground-2-revived.html</guid>
+    <pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate>
+    <category>Need for Speed</category>
+    <description></description>
+  </item>
+  <item>
+    <title>GTA VI no PC: port não oficial é derrubado pela Take-Two</title>
+    <link>https://mozaiam.github.io/noticia-gta6-lancamento.html</link>
+    <guid isPermaLink="true">https://mozaiam.github.io/noticia-gta6-lancamento.html</guid>
+    <pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate>
+    <category>GTA VI · Vazamentos</category>
+    <description>Um vazamento atribuído ao Xbox Series X|S levou ao port não oficial de GTA VI para PC, derrubado pela Take-Two com um DMCA.</description>
+  </item>
+  <item>
+    <title>GTA VI: easter eggs e segredos descobertos pelos jogadores</title>
+    <link>https://mozaiam.github.io/noticia-gta6-easter-eggs.html</link>
+    <guid isPermaLink="true">https://mozaiam.github.io/noticia-gta6-easter-eggs.html</guid>
+    <pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate>
+    <category>GTA VI · Descobertas</category>
+    <description>Depois do lançamento, jogadores começaram a compartilhar descobertas em Leonida, incluindo referências a outros jogos, cultura pop e locais secretos.</description>
+  </item>
   <item>
     <title>Proton 11.0-3 chega como versão estável</title>
     <link>https://mozaiam.github.io/noticia-proton-11-0-3-estavel.html</link>
@@ -19,14 +62,6 @@
     <pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate>
     <category>Proton</category>
     <description>A Valve lançou o Proton 11.0-3 como nova versão estável, com 15 jogos a mais funcionando no Linux e correções de problemas do Proton 11.</description>
-  </item>
-  <item>
-    <title>GTA VI chega com nota 99 no Metacritic, mas só no console</title>
-    <link>https://mozaiam.github.io/noticia-gta6-lancamento.html</link>
-    <guid isPermaLink="true">https://mozaiam.github.io/noticia-gta6-lancamento.html</guid>
-    <pubDate>Fri, 20 Nov 2026 12:00:00 -0300</pubDate>
-    <category>Games</category>
-    <description>O GTA VI foi lançado em 19 de novembro para PS5 e Xbox Series X|S e estreou com nota 99 no Metacritic. Ainda não há versão para PC confirmada.</description>
   </item>
   <item>
     <title>SCUM ganha suporte oficial no Linux pelo Proton</title>
@@ -50,7 +85,7 @@
     <guid isPermaLink="true">https://mozaiam.github.io/noticia-proton-11-0-3-testes.html</guid>
     <pubDate>Tue, 10 Nov 2026 12:00:00 -0300</pubDate>
     <category>Proton</category>
-    <description>A Valve atualizou o Proton Experimental com correções para jogos do Windows no Linux, e uma candidata ao Proton 11.0-3 está em testes para virar a próxima versão estável.</description>
+    <description>Atualização: o Proton 11.0-3 já saiu como versão estável. Esta é a notícia de 10 de novembro, quando ele ainda estava em testes.</description>
   </item>
   <item>
     <title>Linux chega perto de 4% na pesquisa da Steam</title>
@@ -66,15 +101,15 @@
     <guid isPermaLink="true">https://mozaiam.github.io/noticia-kernel-linux-7-3.html</guid>
     <pubDate>Mon, 19 Oct 2026 12:00:00 -0300</pubDate>
     <category>Linux</category>
-    <description>O kernel Linux 7.3 foi lançado. Para quem joga com pouca memória de vídeo, a novidade é a primeira parte de um trabalho de engenheiros da Valve: quando a memória da placa enche, o kernel pode mover dados menos importantes para a RAM do sistema.</description>
+    <description>Kernel Linux 7.3 traz a primeira parte do trabalho da Valve para liberar VRAM: quando a memória de vídeo enche, dados menos usados vão para a RAM.</description>
   </item>
   <item>
-    <title>Linux Mint 27 “Adrien”: data de lançamento e novidades</title>
+    <title>Linux Mint 27 “Adrien” entra em beta</title>
     <link>https://mozaiam.github.io/noticia-linux-mint-27.html</link>
     <guid isPermaLink="true">https://mozaiam.github.io/noticia-linux-mint-27.html</guid>
     <pubDate>Wed, 14 Oct 2026 12:00:00 -0300</pubDate>
     <category>Linux</category>
-    <description>O Linux Mint 27 “Adrien” deve sair no Natal de 2026, com base no Ubuntu 26.04, Cinnamon em Wayland e fim das versões intermediárias. Veja o que já é oficial.</description>
+    <description>O beta oficial do Linux Mint 27 “Adrien” foi publicado em 27 de novembro de 2026. A versão estável ainda não foi lançada.</description>
   </item>
   <item>
     <title>Ogre Battle 64 ganha versões jogáveis no PC</title>
@@ -90,7 +125,7 @@
     <guid isPermaLink="true">https://mozaiam.github.io/noticia-pcsx2-2-8.html</guid>
     <pubDate>Fri, 28 Aug 2026 12:00:00 -0300</pubDate>
     <category>Emulação</category>
-    <description>O PCSX2 2.8.0 foi lançado cerca de seis meses depois da versão 2.6.0, com mudanças concentradas no motor gráfico: mais desempenho, correções de renderização e mais precisão.</description>
+    <description>PCSX2 2.8.0 foi lançado seis meses após o 2.6.0, com foco no motor gráfico: mais desempenho, correções de renderização e mais precisão.</description>
   </item>
   <item>
     <title>Mario Kart Wiicompiled sai do anúncio e ganha repositório</title>
@@ -116,5 +151,5 @@
     <category>Recompilados</category>
     <description>Quest 64 ganhou um port para PC feito com o N64Recomp, na versão 0.1.</description>
   </item>
-<item><title>DXVK 3.2 melhora o frame pacing em jogos Direct3D</title><link>https://mozaiam.github.io/noticia-dxvk-3-2.html</link><guid>https://mozaiam.github.io/noticia-dxvk-3-2.html</guid><pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate><description>DXVK 3.2 adiciona suporte a Present Timing, além de melhorias e correções.</description></item></channel>
+</channel>
 </rss>

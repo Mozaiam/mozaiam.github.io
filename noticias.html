@@ -98,6 +98,7 @@ li { margin: .5rem 0; }
 .item h2 { margin: 0 0 .4rem; font-size: 1.35rem; line-height: 1.2; }
 .item p { margin: 0; }
 .vazio { margin: 1.5rem 0; }
+.item[hidden] { display: none; }
 @media (max-width: 560px) { .item { grid-template-columns: 1fr; } .item img { width: 100%; } }
 </style>
 <link href="tema.css" rel="stylesheet"/><link href="redesign.css" rel="stylesheet"/>
@@ -105,21 +106,22 @@ li { margin: .5rem 0; }
 <link href="https://mozaiam.github.io/feed.xml" rel="alternate" title="Controle Quebrado" type="application/rss+xml"/>
 </head>
 <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
 <div class="wrap bar">
-<a class="logo" href="index.html"><img alt="" height="40" src="icone.png" width="40"/>Controle Quebrado</a>
+<a class="logo" href="index.html"><img src="icone.png" alt="" width="40" height="40">Controle Quebrado</a>
 <nav aria-label="Principal" class="menu">
 <a href="index.html">Início</a>
-<a href="noticias.html">Notícias</a>
+<a href="noticias.html" aria-current="page">Notícias</a>
 <a href="videos.html">Vídeos</a>
 <a href="pcsx2-linux-mint.html">Guias</a>
 <details class="nav-group"><summary>Canais</summary><div class="nav-menu"><a href="canal-controle-quebrado.html">Controle Quebrado</a><a href="canal-caio-mendonca.html">Caio Mendonça</a></div></details>
 <a href="sobre.html">Sobre</a>
 </nav>
-<a class="sub" href="https://www.youtube.com/@controlequebrado_tv">Inscreva-se no canal</a>
+<a class="sub" href="https://www.youtube.com/@controlequebrado_tv" target="_blank" rel="noopener">Inscreva-se no canal</a>
 </div>
 </header>
-<main class="container">
+<main id="conteudo" class="container">
 <h1>Todas as <span>notícias</span></h1>
 <p>Lançamentos de Linux, games, emulação e recompilações, do mais novo para o mais antigo. <a href="feed.xml">Assine o feed RSS</a>.</p>
 <p><label class="sr-only" for="busca">Buscar nas notícias</label><input autocomplete="off" class="busca" id="busca" placeholder="Buscar: Proton, Steam, PCSX2..." type="search"/></p>
@@ -130,6 +132,7 @@ li { margin: .5rem 0; }
 <li class="item" data-canal="controle" data-texto="ge proton 11-16 linux dxvk vkd3d proton shader wayland">
 <a aria-hidden="true" href="noticia-ge-proton-11-16.html" tabindex="-1"><img alt="" loading="lazy" src="noticia-proton.jpg"/></a><div><p class="meta">[ Linux · Proton ] · <time datetime="2026-12-01">1º de dezembro de 2026</time></p><h2><a href="noticia-ge-proton-11-16.html">GE-Proton 11-16 traz correções de shaders e melhorias no Wayland</a></h2><p>Atualização comunitária corrige renderização, controles e problemas em jogos no Linux.</p></div></li>
 
+<li class="item" data-canal="controle" data-texto="dxvk 3.2 frame pacing direct3d vulkan present timing linux games desempenho"><a aria-hidden="true" href="noticia-dxvk-3-2.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-proton.jpg" width="800"/></a><div><p class="meta">[ Linux · Games ] · <time datetime="2026-11-26">26 de novembro de 2026</time></p><h2><a href="noticia-dxvk-3-2.html">DXVK 3.2 melhora o frame pacing em jogos Direct3D</a></h2><p>Suporte a Present Timing e correções, com efeitos dependentes do hardware e software.</p></div></li>
 <li class="item" data-texto="underground 2 revived need for speed underground 2 navegador multiplayer webgpu comunidade nfsu2 caio mendonca" data-canal="caio"><a aria-hidden="true" href="underground-2-revived.html" tabindex="-1"><img alt="" height="563" loading="lazy" src="nfsu2-revived.jpg" width="1000"/></a><div><p class="meta">[ Need for Speed ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="underground-2-revived.html">Underground 2 Revived: NFSU2 no navegador</a></h2><p>Projeto comunitário com multiplayer, free roam e melhorias; o código público foi arquivado, mas o site segue ativo.</p></div></li>
 <li class="item" data-canal="geral" data-texto="gta vi pc port nao oficial vazamento xbox series x leonida take two dmca recompilacao rumor"><a aria-hidden="true" href="noticia-gta6-lancamento.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-gta6.jpg" width="800"/></a><div><p class="meta">[ GTA VI · Vazamentos ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="noticia-gta6-lancamento.html">GTA VI no PC: port não oficial é derrubado pela Take-Two</a></h2><p>O projeto Leonida tentava recompilar uma build atribuída ao Xbox. Uma notificação DMCA levou à remoção de milhares de repositórios.</p></div></li>
 <li class="item" data-canal="geral" data-texto="gta vi easter eggs segredos descobertas jogadores vice city dexter velozes furiosos referencias"><a aria-hidden="true" href="noticia-gta6-easter-eggs.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-gta6.jpg" width="800"/></a><div><p class="meta">[ GTA VI · Descobertas ] · <time datetime="2026-11-25">25 de novembro de 2026</time></p><h2><a href="noticia-gta6-easter-eggs.html">GTA VI: easter eggs e segredos descobertos pelos jogadores</a></h2><p>Referências a outros jogos, cultura pop e pistas escondidas estão entre as descobertas divulgadas após o lançamento.</p></div></li>
@@ -186,7 +189,7 @@ li { margin: .5rem 0; }
 <a aria-hidden="true" href="noticia-linux-mint-27.html" tabindex="-1"><img alt="" height="450" loading="lazy" src="noticia-mint.jpg" width="800"/></a>
 <div>
 <p class="meta">[ Linux ] · <time datetime="2026-10-14">14 de outubro de 2026</time></p>
-<h2><a href="noticia-linux-mint-27.html">Linux Mint 27 “Adrien”: data de lançamento e novidades</a></h2>
+<h2><a href="noticia-linux-mint-27.html">Linux Mint 27 “Adrien” entra em beta</a></h2>
 <p>O Linux Mint 27 “Adrien” deve sair no Natal de 2026, com base no Ubuntu 26.04, Cinnamon em Wayland e fim das versões intermediárias. Veja o que já é oficial.</p>
 </div>
 </li>
@@ -231,32 +234,52 @@ li { margin: .5rem 0; }
 </div>
 </li>
 </ul>
-<p class="vazio" hidden="" id="vazio">Nenhuma notícia encontrada para essa busca.</p>
-<article class="card"><div class="t"><span class="tag">Linux · Games · 26/11/2026</span><h3><a href="noticia-dxvk-3-2.html">DXVK 3.2 melhora o frame pacing em jogos Direct3D</a></h3><p>Suporte a Present Timing e correções, com efeitos dependentes do hardware e software.</p></div></article></main>
+<p class="vazio" hidden="" id="vazio">Nenhuma notícia encontrada com esses filtros.</p></main>
 <footer class="bot">
 <div class="wrap">
 <span>© 2026 Controle Quebrado</span>
 <nav aria-label="Rodapé">
-<a href="sobre.html">Sobre</a><a href="noticias.html">Notícias</a><a href="comandos.html">Comandos</a><a href="quiz-driver.html">Quiz de driver</a><a href="indicados.html">Indicados</a><a href="contato.html">Contato</a><a href="privacidade.html">Privacidade</a><a href="apoie.html">Apoie</a><a href="feed.xml">RSS</a><a href="https://www.youtube.com/@controlequebrado_tv" rel="noopener" target="_blank">Controle Quebrado</a><a href="https://www.youtube.com/@caiomendonca8509/videos" rel="noopener" target="_blank">Caio Mendonça</a>
+<a href="sobre.html">Sobre</a><a href="noticias.html">Notícias</a><a href="comandos.html">Comandos</a><a href="quiz-driver.html">Quiz de driver</a><a href="indicados.html">Indicados</a><a href="contato.html">Contato</a><a href="privacidade.html">Privacidade</a><a href="apoie.html">Apoie</a><a href="feed.xml">RSS</a><a href="https://www.youtube.com/@controlequebrado_tv" target="_blank" rel="noopener">Controle Quebrado</a><a href="https://www.youtube.com/@caiomendonca8509/videos" target="_blank" rel="noopener">Caio Mendonça</a>
 </nav>
 </div>
 </footer>
 <script>
 (function () {
-  var campo = document.getElementById("busca"), itens = document.querySelectorAll("#lista .item");
+  var campo = document.getElementById("busca");
+  var itens = Array.prototype.slice.call(document.querySelectorAll("#lista .item"));
+  var botoes = Array.prototype.slice.call(document.querySelectorAll("[data-filtro]"));
   var vazio = document.getElementById("vazio"), contagem = document.getElementById("contagem");
+  var canalAtual = "todos";
   function norm(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
-  function filtrar() {
+  function aplicar() {
     var termo = norm(campo.value.trim()), n = 0;
     itens.forEach(function (li) {
-      var ok = !termo || norm(li.getAttribute("data-texto")).indexOf(termo) !== -1;
-      li.hidden = !ok; if (ok) n++;
+      var texto = norm(li.getAttribute("data-texto") || li.textContent);
+      var canal = li.getAttribute("data-canal") || "geral";
+      var okCanal = canalAtual === "todos" || canal === "geral" || canal === canalAtual;
+      var okBusca = !termo || texto.indexOf(termo) !== -1;
+      var ok = okCanal && okBusca;
+      li.hidden = !ok;
+      if (ok) n++;
     });
     vazio.hidden = n !== 0;
     contagem.textContent = n + (n === 1 ? " notícia encontrada" : " notícias encontradas");
   }
-  campo.addEventListener("input", filtrar);
+  botoes.forEach(function (b) {
+    b.addEventListener("click", function () {
+      canalAtual = b.getAttribute("data-filtro");
+      botoes.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      aplicar();
+    });
+  });
+  campo.addEventListener("input", aplicar);
+  var params = new URLSearchParams(location.search);
+  var c = params.get("canal");
+  if (c === "controle" || c === "caio") {
+    var alvo = botoes.filter(function (b) { return b.getAttribute("data-filtro") === c; })[0];
+    if (alvo) alvo.click();
+  }
+  aplicar();
 })();
-</script>
-<script>(function(){const buttons=[...document.querySelectorAll('[data-filtro]')];const items=[...document.querySelectorAll('#lista .item')];function apply(value){buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filtro===value)));items.forEach(item=>{const c=item.dataset.canal||'geral';item.hidden=!(value==='todos'||c==='geral'||c===value);});}buttons.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.filtro)));const params=new URLSearchParams(location.search);if(['controle','caio'].includes(params.get('canal')))apply(params.get('canal'));})();</script></body>
+</script></body>
 </html>
